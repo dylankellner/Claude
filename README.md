@@ -1,8 +1,10 @@
-# Free apps, built with Claude Code
+# Apps built with Claude Code
 
 I'm just a dude trying to make apps that are available 100% free, built using Claude Code. It's cost me quite a bit out of pocket for hosting and domains, but I just want to make things that benefit other people.
 
 Each of these started as a gap I found personally: topics or tools I couldn't find, or that were locked behind a paywall. I think information should be free.
+
+The one exception to "free" is Redline Records, which is a one-off purchase.
 
 ## Available now
 
@@ -13,6 +15,7 @@ Each of these started as a gap I found personally: topics or tools I couldn't fi
 | [**Floopler**](apps/floopler.md) | Free floor planner in your browser. Plan rooms, renovations and gardens, then see them in 3D. | Web browser (Mac download also offered on the site) | [Website](https://floopler.com) |
 | [**The Card Game**](apps/the-card-game.md) | A family-favourite rummy-style card game. Play offline or online, free. | iPhone, iPad (Android in beta) | [Website](https://thebestcardgame.com) · [App Store](https://apps.apple.com/au/app/the-card-game/id6821740327) |
 | [**FeastyBoi**](apps/feastyboi.md) | Find the best-value Uber Eats meals near you with a free browser extension. | Desktop Chromium browsers (Chrome, Edge, Brave) with the browser extension | [Website](https://feastyboi.com) |
+| [**Redline Records**](apps/redline-records.md) | Garage, logbook and reference library for JDM cars. One purchase, no subscription. | iPhone, iPad | [Website](https://redlinerecords.com.au) · [App Store](https://apps.apple.com/au/app/redline-records/id6810109604) |
 
 ## In development
 
@@ -24,6 +27,16 @@ Each of these started as a gap I found personally: topics or tools I couldn't fi
 | [**Advena Interstellar**](apps/advena-interstellar.md) | Space, sky maps, a universe simulator and UAP case files, offline and free. | iPhone | Coming soon |
 | [**Lumina Aura**](apps/lumina-aura.md) | Consciousness, tradition and the science of mind in one free offline library. | iPhone | Coming soon |
 | [**Limen Unknown**](apps/limen-unknown.md) | The unexplained, rated by the evidence. Free and offline. | iPhone | Coming soon |
+| [**Pocket Procrastinator**](apps/pocket-procrastinator.md) | Sixteen offline word, number and quiz games in one free app. | iPhone (iOS 17 or later) | Coming soon |
+
+## Personal tools and websites
+
+| App | What it does | Platform | Links |
+|---|---|---|---|
+| [**Viera Remote**](apps/vieraremote.md) | Control a Panasonic Viera TV from your Mac. | macOS | Not public |
+| [**MegaApp**](apps/megaapp.md) | A Mac dashboard for keeping track of all your app projects. | macOS | Not public |
+| [**Santai Studio**](apps/santai-studio.md) | A phone-friendly marketing assistant built for a small pottery and art studio. | Web app (phone first) | Not public |
+| [**Grandmaster Building**](apps/grandmaster-building.md) | A website built for a local building business. | Website | Not public |
 
 ## A quick look
 
