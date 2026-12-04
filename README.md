@@ -1,0 +1,36 @@
+# Free apps, built with Claude Code
+
+I'm just a dude trying to make apps that are available 100% free, built using Claude Code. It's cost me quite a bit out of pocket for hosting and domains, but I just want to make things that benefit other people.
+
+Each of these started as a gap I found personally: topics or tools I couldn't find, or that were locked behind a paywall. I think information should be free.
+
+## Available now
+
+| App | What it does | Platform | Links |
+|---|---|---|---|
+| [**WhereIsMummy**](apps/whereismummy.md) | Plan your trip, share one code, and let family follow along on a live map. Free, no ads. | Web, iPhone, iPad | [Website](https://whereismummy.com) · [App Store](https://apps.apple.com/au/app/where-is-mummy/id6824312252) |
+| [**Scanny McScanface**](apps/scanny-mcscanface.md) | Scan documents to PDF or images, then compress or split them to fit in an email. Free and fully on-device. | iPhone, iPad | [App Store](https://apps.apple.com/au/app/scanny-mcscanface/id6824319143) |
+| [**Floopler**](apps/floopler.md) | Free floor planner in your browser. Plan rooms, renovations and gardens, then see them in 3D. | Web browser (Mac download also offered on the site) | [Website](https://floopler.com) |
+| [**The Card Game**](apps/the-card-game.md) | A family-favourite rummy-style card game. Play offline or online, free. | iPhone, iPad (Android in beta) | [Website](https://thebestcardgame.com) · [App Store](https://apps.apple.com/au/app/the-card-game/id6821740327) |
+| [**FeastyBoi**](apps/feastyboi.md) | Find the best-value Uber Eats meals near you with a free browser extension. | Desktop Chromium browsers (Chrome, Edge, Brave) with the browser extension | [Website](https://feastyboi.com) |
+
+## In development
+
+| App | What it does | Platform | Links |
+|---|---|---|---|
+| [**Offline Survival Handbook**](apps/offline-survival-handbook.md) | First aid, water, food, shelter and a 48-hour plan, all on your phone with no signal needed. | iPhone, iPad | Coming soon |
+| [**FareWatch**](apps/farewatch.md) | A Mac menu bar app that checks your holiday flights daily and flags the good deals. | macOS menu bar (runs locally) | Coming soon |
+| [**Emotional Foothold**](apps/foothold.md) | Name what you feel and find the next small step. Private, free and in development. | iPhone (iOS 26 or later) | Coming soon |
+| [**Advena Interstellar**](apps/advena-interstellar.md) | Space, sky maps, a universe simulator and UAP case files, offline and free. | iPhone | Coming soon |
+| [**Lumina Aura**](apps/lumina-aura.md) | Consciousness, tradition and the science of mind in one free offline library. | iPhone | Coming soon |
+| [**Limen Unknown**](apps/limen-unknown.md) | The unexplained, rated by the evidence. Free and offline. | iPhone | Coming soon |
+
+## A quick look
+
+<img src="screenshots/whereismummy/02-now.jpg" width="200" alt="WhereIsMummy"> <img src="screenshots/scanny-mcscanface/01-scan.jpg" width="200" alt="Scanny McScanface"> <img src="screenshots/the-card-game/02-fourteen-cards.jpg" width="200" alt="The Card Game"> <img src="screenshots/offline-survival-handbook/01-home.jpg" width="200" alt="Offline Survival Handbook">
+
+<img src="screenshots/floopler/sample-house.jpg" width="820" alt="Floopler">
+
+## Promoting these apps
+
+Each app page has a tagline, short description, audience and ready-to-post copy. There's also a [promotion kit](PROMOTION.md) covering the whole collection.
