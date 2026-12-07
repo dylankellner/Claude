@@ -1,10 +1,10 @@
 # Apps built with assistance from Claude Code
 
-I'm just a dude trying to make apps that are available 100% free, built using Claude Code. It's cost me quite a bit out of pocket for hosting and domains, but I just want to make things that benefit other people.
+Developing apps that are available 100% free, supported by Claude Code, for benefit of the community.
 
 Each of these started as a gap I found personally: topics or tools I couldn't find, or that were locked behind a paywall. I think information should be free.
 
-The one exception to "free" is Redline Records, which is a one-off purchase.
+The one exception to "free" is Redline Records, which is a one-off purchase - this app contains 2+ years of manually gathered and verified vehicle specific information.
 
 ## Available now
 
