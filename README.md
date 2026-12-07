@@ -1,4 +1,4 @@
-# Apps built with Claude Code
+# Apps built with assistance from Claude Code
 
 I'm just a dude trying to make apps that are available 100% free, built using Claude Code. It's cost me quite a bit out of pocket for hosting and domains, but I just want to make things that benefit other people.
 
