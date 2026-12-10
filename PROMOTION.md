@@ -8,7 +8,7 @@ I'm just a dude trying to make apps that are available 100% free, built using Cl
 
 Each of these started as a gap I found personally: topics or tools I couldn't find, or that were locked behind a paywall. I think information should be free.
 
-The one exception to "free" is Redline Records, which is a one-off purchase.
+The exceptions to "free" are Redline Records and Offline Survival Handbook, which are one-off purchases.
 
 ## Collection posts
 

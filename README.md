@@ -4,7 +4,7 @@ Developing apps that are available 100% free, supported by Claude Code, for bene
 
 Each of these started as a gap I found personally: topics or tools I couldn't find, or that were locked behind a paywall. I think information should be free.
 
-The one exception to "free" is Redline Records, which is a one-off purchase - this app contains 2+ years of manually gathered and verified vehicle specific information.
+The exceptions to "free" are Redline Records and Offline Survival Handbook, which are one-off purchases. Redline Records contains 2+ years of manually gathered and verified vehicle specific information, and Offline Survival Handbook is a large offline library of guides and tools with no subscription.
 
 ## Available now
 
@@ -18,12 +18,12 @@ The one exception to "free" is Redline Records, which is a one-off purchase - th
 | [**Redline Records**](apps/redline-records.md) | Garage, logbook and reference library for JDM cars. One purchase, no subscription. | iPhone, iPad | [Website](https://redlinerecords.com.au) · [App Store](https://apps.apple.com/au/app/redline-records/id6810109604) |
 | [**CyberWatchDock**](apps/cyberwatchdock.md) | A menu bar and system tray app that watches trusted sources and flags major breaches, hacks and zero-days with a traffic light. Free, no accounts. | macOS menu bar, Windows system tray | [Website](https://cyberwatchdock.com) |
 | [**Do I Panic Yet?**](apps/doipanicyet.md) | A speedometer for the news. Reads headlines and official alerts and tells you, for where you live, whether it's time to panic yet. Free, no accounts. | Web browser | [Website](https://doipanicyet.com) |
+| [**Offline Survival Handbook**](apps/offline-survival-handbook.md) | First aid, water, food, shelter and a 48-hour plan, all on your phone with no signal needed. $2.99, one-off, no subscription. | iPhone, iPad | [App Store](https://apps.apple.com/au/app/offline-survival-handbook/id6821921787) |
 
 ## In development
 
 | App | What it does | Platform | Links |
 |---|---|---|---|
-| [**Offline Survival Handbook**](apps/offline-survival-handbook.md) | First aid, water, food, shelter and a 48-hour plan, all on your phone with no signal needed. | iPhone, iPad | Coming soon |
 | [**FareWatch**](apps/farewatch.md) | A Mac menu bar app that checks your holiday flights daily and flags the good deals. | macOS menu bar (runs locally) | Coming soon |
 | [**Emotional Foothold**](apps/foothold.md) | Name what you feel and find the next small step. Private, free and in development. | iPhone (iOS 26 or later) | Coming soon |
 | [**Advena Interstellar**](apps/advena-interstellar.md) | Space, sky maps, a universe simulator and UAP case files, offline and free. | iPhone | Coming soon |

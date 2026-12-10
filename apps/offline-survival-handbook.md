@@ -4,9 +4,10 @@
 
 | | |
 |---|---|
-| Status | In development |
+| Status | Available now |
 | Platform | iPhone, iPad |
-| Price | Free |
+| Price | $2.99 one-off, no subscription |
+| Get it | [App Store](https://apps.apple.com/au/app/offline-survival-handbook/id6821921787) |
 
 A completely offline survival library and toolkit for when the internet, power or phone network fails: first aid, health, water, food and cooking, shelter, repairs, power, disasters and more, plus family emergency plans you can share.
 
@@ -14,14 +15,16 @@ A completely offline survival library and toolkit for when the internet, power o
 
 ## Features
 
-- 380+ plain-language guides
-- 42 offline tools, including compass, GPS, flashlight and SOS, CPR metronome and calculators
-- Hour-by-hour "First 48 Hours" plan
-- Emergency numbers for around 170 countries and a phrasebook in 24 languages
-- Family plan with rally points, shareable as a PDF or file
-- Printable PDFs for dozens of emergencies, ready to AirDrop
+- Hour-by-hour "First 48 Hours" plan with a built-in clock and tick-off steps
+- 210+ plain-language guides: first aid and CPR, water, food and cooking, shelter, fire and power, repairs, navigation, disasters and more
+- 240 public domain and openly licensed photos and 35 knots with pictures
+- Your region: plants, fish and dangerous wildlife shown are the ones found where you live (built for Australia, with guides for 10 regions)
+- Scenario playbooks: someone is hurt, no clean water, power is out, lost outdoors, bushfire and more
+- Prep checklist in four tiers, and an offline map of water sources, hospitals and shelters
+- 28 offline tools, including compass, GPS and waypoints, flashlight and SOS, CPR metronome and calculators
+- Family plan with rally points and a safe word, shareable as a PDF or file, plus a printable "Golden Survival Guide"
 - Menus and tools in 9 languages (guides are in English)
-- No account, no ads, no tracking
+- No account, no ads, no tracking. Everything stays on your device
 
 ## Screenshots
 
@@ -46,10 +49,10 @@ A completely offline survival library and toolkit for when the internet, power o
 
 **Social posts:**
 
-1. No signal. No power. Do you know what to do in the first 48 hours? Offline Survival Handbook is coming soon, free.
-2. 380+ guides and 42 tools that don't need the internet. Because emergencies don't wait for reception.
-3. Make a family emergency plan, export it as a PDF and AirDrop it to everyone at the table.
+1. No signal. No power. Do you know what to do in the first 48 hours? Offline Survival Handbook is out now on the App Store.
+2. 210+ guides and 28 tools that don't need the internet. Because emergencies don't wait for reception.
+3. Make a family emergency plan, export it as a PDF and AirDrop it to everyone at the table. $2.99 once, no subscription.
 
-**Hashtags:** #emergencypreparedness #firstaid #offline #camping #survival
+**Hashtags:** #emergencypreparedness #appstore #firstaid #offline #camping #survival
 
 [Back to all apps](../README.md)
