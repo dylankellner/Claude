@@ -23,6 +23,12 @@ A one-page site with a needle that tells you, plainly, whether it's time to pani
 - Rule-based scoring, no AI guesswork, and every signal links back to where it came from
 - No account, no ads, no tracking
 
+## Screenshots
+
+<img src="../screenshots/doipanicyet/01-needle.jpg" width="320" alt="01-needle">
+<img src="../screenshots/doipanicyet/02-signals.jpg" width="420" alt="02-signals">
+<img src="../screenshots/doipanicyet/03-scale.jpg" width="320" alt="03-scale">
+
 ## Advertising kit
 
 **Tagline:** A speedometer for the news. Is it time to panic yet?
