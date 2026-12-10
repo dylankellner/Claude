@@ -17,6 +17,7 @@ The one exception to "free" is Redline Records, which is a one-off purchase - th
 | [**FeastyBoi**](apps/feastyboi.md) | Find the best-value Uber Eats meals near you with a free browser extension. | Desktop Chromium browsers (Chrome, Edge, Brave) with the browser extension | [Website](https://feastyboi.com) |
 | [**Redline Records**](apps/redline-records.md) | Garage, logbook and reference library for JDM cars. One purchase, no subscription. | iPhone, iPad | [Website](https://redlinerecords.com.au) · [App Store](https://apps.apple.com/au/app/redline-records/id6810109604) |
 | [**CyberWatchDock**](apps/cyberwatchdock.md) | A menu bar and system tray app that watches trusted sources and flags major breaches, hacks and zero-days with a traffic light. Free, no accounts. | macOS menu bar, Windows system tray | [Website](https://cyberwatchdock.com) |
+| [**Do I Panic Yet?**](apps/doipanicyet.md) | A speedometer for the news. Reads headlines and official alerts and tells you, for where you live, whether it's time to panic yet. Free, no accounts. | Web browser | [Website](https://doipanicyet.com) |
 
 ## In development
 
