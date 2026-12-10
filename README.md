@@ -16,6 +16,7 @@ The one exception to "free" is Redline Records, which is a one-off purchase - th
 | [**The Card Game**](apps/the-card-game.md) | A family-favourite rummy-style card game. Play offline or online, free. | iPhone, iPad (Android in beta) | [Website](https://thebestcardgame.com) · [App Store](https://apps.apple.com/au/app/the-card-game/id6821740327) |
 | [**FeastyBoi**](apps/feastyboi.md) | Find the best-value Uber Eats meals near you with a free browser extension. | Desktop Chromium browsers (Chrome, Edge, Brave) with the browser extension | [Website](https://feastyboi.com) |
 | [**Redline Records**](apps/redline-records.md) | Garage, logbook and reference library for JDM cars. One purchase, no subscription. | iPhone, iPad | [Website](https://redlinerecords.com.au) · [App Store](https://apps.apple.com/au/app/redline-records/id6810109604) |
+| [**CyberWatchDock**](apps/cyberwatchdock.md) | A menu bar and system tray app that watches trusted sources and flags major breaches, hacks and zero-days with a traffic light. Free, no accounts. | macOS menu bar, Windows system tray | [Website](https://cyberwatchdock.com) |
 
 ## In development
 
@@ -40,7 +41,7 @@ The one exception to "free" is Redline Records, which is a one-off purchase - th
 
 ## A quick look
 
-<img src="screenshots/whereismummy/02-now.jpg" width="200" alt="WhereIsMummy"> <img src="screenshots/scanny-mcscanface/01-scan.jpg" width="200" alt="Scanny McScanface"> <img src="screenshots/the-card-game/02-fourteen-cards.jpg" width="200" alt="The Card Game"> <img src="screenshots/offline-survival-handbook/01-home.jpg" width="200" alt="Offline Survival Handbook">
+<img src="screenshots/whereismummy/02-now.jpg" width="200" alt="WhereIsMummy"> <img src="screenshots/scanny-mcscanface/01-scan.jpg" width="200" alt="Scanny McScanface"> <img src="screenshots/the-card-game/02-fourteen-cards.jpg" width="200" alt="The Card Game"> <img src="screenshots/offline-survival-handbook/01-home.jpg" width="200" alt="Offline Survival Handbook"> <img src="screenshots/cyberwatchdock/01-feed.jpg" width="200" alt="CyberWatchDock">
 
 <img src="screenshots/floopler/sample-house.jpg" width="820" alt="Floopler">
 
