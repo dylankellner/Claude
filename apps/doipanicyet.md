@@ -18,10 +18,29 @@ A one-page site with a needle that tells you, plainly, whether it's time to pani
 - Speedometer needle with six levels: All clear, Keep an eye out, Get prepared, Get ready, Stockpile, Panic
 - Each place shows a verdict, a short "what's going on", the key signals with their sources, and a practical checklist
 - Defaults to your location, or pick any supported place manually
-- Refreshes every 30 minutes from around 150 news and official feeds, including weather, earthquake, health, cyber and central bank sources
+- Refreshes every 30 minutes from more than 150 news and official feeds, including weather, earthquake, health, cyber and central bank sources
+- "What's going on" quotes the newest relevant article and says how old it is
 - A big call needs agreement: a high level needs several independent sources or an official one, so a single loud headline doesn't set off the alarm
 - Rule-based scoring, no AI guesswork, and every signal links back to where it came from
 - No account, no ads, no tracking
+- A private admin page lets me override a verdict if something happens, and remove posts that aren't relevant
+
+## How it works
+
+1. **Collect.** Every 30 minutes a script reads more than 150 feeds: national news outlets, government and emergency agencies, weather and earthquake services, health bodies, central banks and cyber security sources.
+2. **Understand.** Each headline is matched against a large keyword lexicon (cyber, conflict, economy, supply, health, weather and disasters, unrest, infrastructure), with words that raise or lower the seriousness, in several languages.
+3. **Group.** Stories about the same event are clustered, and outlets owned by the same publisher count once, so ten copies of one wire story are not ten sources.
+4. **Score.** The more independent sources agree, the higher the weight. Local stories count more than far-away ones, official alerts count more than commentary, and a story fades as it is resolved or gets old. The result is a score out of 100, split into six equal levels.
+5. **Guardrails.** Nothing above level 4 without 3 or more independent sources or an official alert, and the level can only rise one step per run.
+6. **Publish.** A static page reads the result and moves the needle.
+
+### Places covered
+
+Global, Australia, United States, United Kingdom, Canada, Germany, Japan and New Zealand.
+
+### Built with
+
+A static HTML, CSS and JavaScript page (no frameworks, no tracking) and a PHP script on ordinary cPanel hosting, run by a cron job. It uses no AI service and no API keys, so it costs nothing to run beyond hosting and the domain.
 
 ## Screenshots
 
