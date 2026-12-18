@@ -19,6 +19,8 @@ The exceptions to "free" are Redline Records and Offline Survival Handbook, whic
 | [**CyberWatchDock**](apps/cyberwatchdock.md) | A menu bar and system tray app that watches trusted sources and flags major breaches, hacks and zero-days with a traffic light. Free, no accounts. | macOS menu bar, Windows system tray | [Website](https://cyberwatchdock.com) |
 | [**Do I Panic Yet?**](apps/doipanicyet.md) | A speedometer for the news. Reads headlines and official alerts and tells you, for where you live, whether it's time to panic yet. Free, no accounts. | Web browser | [Website](https://doipanicyet.com) |
 | [**Offline Survival Handbook**](apps/offline-survival-handbook.md) | First aid, water, food, shelter and a 48-hour plan, all on your phone with no signal needed. $2.99, one-off, no subscription. | iPhone, iPad | [App Store](https://apps.apple.com/au/app/offline-survival-handbook/id6821921787) |
+| [**NAScure**](apps/nascure.md) | Home network security that runs on your NAS: every device, its weak spots, leaked family passwords and signs of intrusion, with phone alerts. Free and open source. | Home NAS (ZimaOS, CasaOS) | [Download](https://github.com/dylankellner/Claude/releases/tag/nascure-v1.0.0) |
+| [**NASbudget**](apps/nasbudget.md) | A household budget on your own NAS: pay, bills, savings, home loan and super, synced live between your phones. Free and open source. | Home NAS (ZimaOS, CasaOS), any phone or computer | [Download](https://github.com/dylankellner/Claude/releases/tag/nasbudget-v1.0.0) |
 
 ## In development
 
@@ -42,7 +44,7 @@ The exceptions to "free" are Redline Records and Offline Survival Handbook, whic
 
 ## A quick look
 
-<img src="screenshots/whereismummy/02-now.jpg" width="200" alt="WhereIsMummy"> <img src="screenshots/scanny-mcscanface/01-scan.jpg" width="200" alt="Scanny McScanface"> <img src="screenshots/the-card-game/02-fourteen-cards.jpg" width="200" alt="The Card Game"> <img src="screenshots/offline-survival-handbook/01-home.jpg" width="200" alt="Offline Survival Handbook"> <img src="screenshots/cyberwatchdock/01-feed.jpg" width="200" alt="CyberWatchDock"> <img src="screenshots/doipanicyet/01-needle.jpg" width="200" alt="Do I Panic Yet?">
+<img src="screenshots/whereismummy/02-now.jpg" width="200" alt="WhereIsMummy"> <img src="screenshots/scanny-mcscanface/01-scan.jpg" width="200" alt="Scanny McScanface"> <img src="screenshots/the-card-game/02-fourteen-cards.jpg" width="200" alt="The Card Game"> <img src="screenshots/offline-survival-handbook/01-home.jpg" width="200" alt="Offline Survival Handbook"> <img src="screenshots/cyberwatchdock/01-feed.jpg" width="200" alt="CyberWatchDock"> <img src="screenshots/doipanicyet/01-needle.jpg" width="200" alt="Do I Panic Yet?"> <img src="screenshots/nascure/01-overview.jpg" width="200" alt="NAScure"> <img src="screenshots/nasbudget/01-home.jpg" width="200" alt="NASbudget">
 
 <img src="screenshots/floopler/sample-house.jpg" width="820" alt="Floopler">
 
